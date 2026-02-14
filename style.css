@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8f0;
+    color: #111;
+}
+
+/* HEADER */
+header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    margin-left: 30px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffdee4;
+}
+
+/* HERO */
+/* HERO */
+.hero {
+    background-image:
+        linear-gradient(rgba(255, 105, 135, 0.6), rgba(255, 105, 135, 0.6)),
+        url("./images/heroicecream.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+}
+
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #fff;
+}
+
+.hero-sub {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.hero-mini {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.hero button {
+    margin-top: 30px;
+    padding: 12px 35px;
+    border: none;
+    background: rgb(255, 185, 185);
+    color: #ff4d6d;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #ffe6ea;
+}
+
+/* BRAND SECTION */
+.brand {
+    padding: 100px 8%;
+    text-align: center;
+    background: #ff6b81;
+    color: white;
+}
+
+.brand h2 {
+    font-size: 45px;
+    font-weight: 900;
+}
+
+/* FLAVORS */
+.flavors {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 60px;
+    color: #ff4d6d;
+}
+
+.flavor-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.4s ease;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card h3 {
+    margin-top: 15px;
+    color: #ff4d6d;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 77, 109, 0.2);
+}
+
+.about {
+    padding: 70px 15%;
+    background: #fff8f2;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #5a3e36;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #6b4f4f;
+    line-height: 1.7;
+}
+.contact {
+    padding: 70px 10%;
+    background: linear-gradient(to right, #ffe4ec, #ffd6dd);
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #5a3e36;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #444;
+}
+
+.address {
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #ff4d6d;
+    color: white;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .brand h2 {
+        font-size: 30px;
+    }
+}
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: white;
+    color: #ff4d6d;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #ff4d6d;
+    color: white;
+    transform: scale(1.05);
+}
+html {
+    scroll-behavior: smooth;
+}
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(221, 214, 254, 0.6),
+            rgba(255, 228, 230, 0.6)
+        ),
+        url("./images/heroicecream.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #4a3f55;
+}
+.about p {
+    margin-bottom: 20px;
+}
+.about p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.about p {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    position: relative;
+    color: #5a3e36;
+}
+
+/* Stylish line under heading */
+.about h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #ff4d6d;
+    display: block;
+    margin: 12px auto 25px;
+    border-radius: 5px;
+}
+.about {
+    animation: fadeUp 1.2s ease-in-out;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.about {
+    padding: 90px 15%;
+    background: linear-gradient(to right, #fff8f2, #ffe4ec);
+    text-align: center;
+}
